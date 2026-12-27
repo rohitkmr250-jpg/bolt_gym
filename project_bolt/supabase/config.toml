@@ -1,0 +1,3 @@
+[functions.mcp]
+verify_jwt = false
+entrypoint = "./functions/mcp/index.ts"
